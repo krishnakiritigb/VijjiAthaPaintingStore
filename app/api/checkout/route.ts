@@ -27,7 +27,7 @@ export async function POST(req: Request) {
   }
 
   const currency: Currency = body.currency === 'USD' ? 'USD' : 'CAD';
-  const region: Region = body.region === 'US' ? 'US' : 'CA';
+  const region: Region = 'ON';
 
   const catalog = await loadCatalogFresh();
   const bySku = new Map<string, { painting: Painting; variant: Variant }>();
@@ -87,13 +87,13 @@ export async function POST(req: Request) {
       line_items: lineItems,
       success_url: `${config.siteUrl}/checkout/success?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${config.siteUrl}/cart`,
-      shipping_address_collection: { allowed_countries: [region] },
+      shipping_address_collection: { allowed_countries: ['CA'] },
       phone_number_collection: { enabled: true },
       shipping_options: [
         {
           shipping_rate_data: {
             type: 'fixed_amount',
-            display_name: region === 'CA' ? 'Tracked shipping within Canada' : 'Tracked shipping to the United States',
+            display_name: 'Shipping within Greater Toronto Area (GTA)',
             fixed_amount: { amount: config.shipping[region][currency], currency: currency.toLowerCase() },
             delivery_estimate: {
               minimum: { unit: 'business_day', value: config.deliveryDays.min },

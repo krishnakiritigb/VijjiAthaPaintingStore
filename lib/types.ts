@@ -1,5 +1,5 @@
 export type Currency = 'CAD' | 'USD';
-export type Region = 'CA' | 'US';
+export type Region = 'ON';
 
 /** All money values are integer cents. */
 export interface Variant {

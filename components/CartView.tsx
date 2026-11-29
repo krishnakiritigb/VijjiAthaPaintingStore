@@ -14,7 +14,7 @@ interface Problem {
 
 export function CartView({ shipping, automaticTax }: { shipping: ShippingTable; automaticTax: boolean }) {
   const { items, ready, currency, setQty, remove } = useCart();
-  const [region, setRegion] = useState<Region>(currency === 'USD' ? 'US' : 'CA');
+  const region: Region = 'ON';
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [problems, setProblems] = useState<Problem[]>([]);
@@ -91,17 +91,7 @@ export function CartView({ shipping, automaticTax }: { shipping: ShippingTable; 
       </ul>
 
       <section className="summary" aria-label="Order summary">
-        <fieldset className="options">
-          <legend>Ship to</legend>
-          <div className="options__row">
-            {(['CA', 'US'] as Region[]).map((r) => (
-              <label key={r} className="opt">
-                <input type="radio" name="region" value={r} checked={region === r} onChange={() => setRegion(r)} />
-                <span>{r === 'CA' ? 'Canada' : 'United States'}</span>
-              </label>
-            ))}
-          </div>
-        </fieldset>
+        <p className="summary__note">Shipping to Greater Toronto Area (GTA) only.</p>
 
         <dl className="summary__rows">
           <div>

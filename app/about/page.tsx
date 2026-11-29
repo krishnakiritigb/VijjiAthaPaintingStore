@@ -14,7 +14,7 @@ export default function AboutPage() {
       </p>
       <h2>Shipping</h2>
       <p>
-        Orders ship to Canada and the United States with tracking and insurance. Originals are packed flat and framed-safe. Prints usually ship within two weeks.
+        Orders ship within the Greater Toronto Area (GTA) with tracking. Originals are packed flat and framed-safe. Prints usually ship within two weeks.
       </p>
       <h2>Something specific in mind?</h2>
       <p>

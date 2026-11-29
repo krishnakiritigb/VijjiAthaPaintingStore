@@ -12,7 +12,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 export const metadata: Metadata = {
   metadataBase: new URL(config.siteUrl),
   title: { default: `${config.siteName}: original paintings and prints`, template: `%s | ${config.siteName}` },
-  description: 'Original paintings, canvas prints and photo prints. Shipping across Canada and the United States.',
+  description: 'Original paintings, canvas prints and photo prints. Shipping available in the Greater Toronto Area (GTA).',
   openGraph: { type: 'website', siteName: config.siteName },
 };
 

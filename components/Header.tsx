@@ -29,7 +29,7 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <p>
-        © {new Date().getFullYear()} {config.siteName}. Shipping to Canada and the United States.
+        © {new Date().getFullYear()} {config.siteName}. Shipping available in the Greater Toronto Area (GTA).
       </p>
       <p>
         {config.contactEmail ? <a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a> : null}

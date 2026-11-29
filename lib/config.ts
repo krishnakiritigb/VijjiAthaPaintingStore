@@ -28,8 +28,7 @@ export const config = {
   automaticTax: process.env.STRIPE_AUTOMATIC_TAX === 'true',
   /** Flat per-order shipping, in cents, by destination and checkout currency. */
   shipping: {
-    CA: { CAD: cents('SHIPPING_CA_CAD', 2500), USD: cents('SHIPPING_CA_USD', 1800) },
-    US: { CAD: cents('SHIPPING_US_CAD', 4500), USD: cents('SHIPPING_US_USD', 3200) },
+    ON: { CAD: cents('SHIPPING_ON_CAD', 2500), USD: cents('SHIPPING_ON_USD', 1800) },
   } satisfies Record<Region, Record<Currency, number>>,
   deliveryDays: { min: 5, max: 12 },
 };
