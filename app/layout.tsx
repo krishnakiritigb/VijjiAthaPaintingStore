@@ -7,6 +7,7 @@ import { CartProvider } from '@/components/CartProvider';
 import { Footer, Header } from '@/components/Header';
 import { config } from '@/lib/config';
 import type { Currency } from '@/lib/types';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export const metadata: Metadata = {
   metadataBase: new URL(config.siteUrl),
@@ -33,6 +34,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <main id="main">{children}</main>
           <Footer />
         </CartProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
