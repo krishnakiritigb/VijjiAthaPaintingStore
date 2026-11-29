@@ -1,0 +1,18 @@
+node_modules
+.next
+.env
+.env.local
+.env*.local
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Secrets - never commit
+Secret/
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
